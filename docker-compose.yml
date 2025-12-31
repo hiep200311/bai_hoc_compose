@@ -3,7 +3,7 @@ services:
   trang-web:
     image: nginx
     ports:
-      - "8086:80"  # Cổng 8085 trên Windows trỏ vào cổng 80 trong Docker
+      - "8085:80"  # Cổng 8085 trên Windows trỏ vào cổng 80 trong Docker
 
   du-lieu:
     image: mysql:8.0
